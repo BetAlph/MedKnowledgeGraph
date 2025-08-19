@@ -1,0 +1,5 @@
+{
+  "name": "Medical Knowledge Graph Builder",
+  "description": "An application to build and update a medical knowledge graph from text documents using AI. Users can input text or upload PDFs, analyze the content to extract entities and relationships, and manage the evolving knowledge graph.",
+  "requestFramePermissions": []
+}
